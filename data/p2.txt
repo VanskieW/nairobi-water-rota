@@ -1,0 +1,160 @@
+# region|zone|area|schedule|loc
+Central|Central|Plainsview Rd, Balozi, Joachim, MM Flats, Medo, Unity, Diamond Park 1, Hazina, Akiba, Msa Rd|Tue 8-Wed 8|south_b
+Central|Central|Golden Gate Estates, NHC Bima, Kapiti Court, Sadi Rd, Kapiti Crescent, Muchumbi, Mukoma, Dai Dai, Kedong, Melili, Githeri Rise, parts of Kariba estate, River Bank Phase 1|Mon 8-Tue 8|south_b_golden
+Central|Central|River Bank Phase II|Tue 8-Wed 12|south_b_golden
+Central|Central|Makongeni, Kaloleni and environs|Mon 9-Mon 16, Tue 9-Wed 16, Sun 8-Mon 8|makongeni
+Central|Central|Shauri Moyo (Heshima Rd Primary, Our Lady of Mercy, Govt Quarters First Ave, Shauri Moyo Police, YMCA)|Mon 9-Wed 10|shauri_moyo
+Central|Central|Upper Shauri Moyo (Jua Kali, Burma Market, Baptist Church, KCB, KBC, Rikana)|Tue 9-Wed 8|burma
+Central|Central|California, Majengo, Kariokor, Starehe, Ziwani|Mon 8-Thu 10|kariokor
+Central|Central|Bahati, Kimathi, Jerusalem, Lower Maringo|Wed 8-Fri 10|bahati
+Central|Central|Mbotela, Upper Maringo, Makadara, Hamza and Jericho Lumumba area|Thu 18-Fri 10|maringo
+Central|Central|Buruburu Phase 3 & 4|Fri 10-Sat 16|buruburu_34
+Central|Central|Buruburu Phase 5|Sat 16-Sun 18|buruburu_5
+Central|Central|Buruburu Phase 2 (West)|Sun 10-Sun 18|buruburu_2
+Central|Central|Race Course, Juja Rd A & B, Ushirika, Muratina Rd, Eastleigh|Sat 8-Sat 20, Sun 8-Sun 20, Mon 8-Mon 20|eastleigh
+Central|Central|Kiambiu, City Carton|Sat 9-Sun 8|kiambiu|AMBIG: notice reads "Sat 9:0AM - Sat 8AM"; read as ending Sun 8am
+Central|Central|Jericho Ofafa, Harambee, Uhuru estate|Fri 8:30-Sun 8|jericho
+Central|Central|Gikomba market, Pumwani Hospital, Majengo, lower parts of Shauri Moyo|24/7|gikomba
+Central|Central|Buruburu Phase 1, Phase 2 East, Outering Estate, Pioneer Estate, Phase 5 extension|Sat 9-Sat 20, Sun 8-Sun 20|buruburu_1
+Central|Central|Mater Hospital|24/7|mater
+Central|Central|Highway Secondary, Capital Centre and environs|24/7|capital_centre
+Central|Central|Industrial Area: Enterprise, Addis Ababa, Busia, Lusaka, Dakar, Dar es Salaam, Funzi, Homa Bay, Isiolo, Jirore, Kampala, Likoni, Dunga Rd, Commercial St, Bunyala, parts of Diamond Park|Mon 9-Mon 16, Tue 8-Wed 16, Thu 8-Thu 16|industrial_area
+Central|Central|Lungalunga Rd, KIE, Nanyuki Rd & environs, Sunflag|Mon 9-Mon 16, Tue 8-Wed 15|lungalunga
+Upper Embakasi|Upper Embakasi|Embakasi Barracks, APTC, GSU|24/7|embakasi_barracks
+Upper Embakasi|Upper Embakasi|Mihang'o and Utawala|Wed 8-Wed 17|utawala
+Upper Embakasi|Upper Embakasi|Mama Lucy Hospital|24/7|mama_lucy
+Upper Embakasi|Upper Embakasi|Kariobangi South|Sat 8-Sat 20, Sun 8-Sun 20|kariobangi_south
+Upper Embakasi|Upper Embakasi|Nasra Estate, Sosian Estate, Upper Nyamavilla, Patanisho|Tue 8-Tue 20|nasra
+Upper Embakasi|Upper Embakasi|Jacaranda estate|Tue 8-Tue 20|jacaranda_est
+Upper Embakasi|Upper Embakasi|Lower Nyamavilla, Komarock 3A, Pizza Gardens, Infill A|Fri 17-Sat 8|komarock
+Upper Embakasi|Upper Embakasi|Komarocks Sector 1, 3, Phase 4, 5A, 5B, 3B, Komarock Heights, Infill B, K-Mall|Wed 8-Thu 17|komarock
+Upper Embakasi|Upper Embakasi|Komarock East Estate, Jada Estates|Sat 16-Sun 16|komarock_e
+Upper Embakasi|Upper Embakasi|MacOpolo Njiru, Spring Valley, Upper Njiru|Sun 20-Mon 17|njiru
+Upper Embakasi|Upper Embakasi|Lower Kayole Estate, Kayole North, Kayole Bidii, Lower Matopeni, Kayole Sharp Corner, Bondeni, Sabasaba|Thu 16-Fri 9|kayole_lower
+Upper Embakasi|Upper Embakasi|Kangundo Road (Njiru to Upper Buruburu Farmers)|Thu 8-Thu 16|kangundo_rd
+Upper Embakasi|Upper Embakasi|Kangundo Road (Buruburu Farmers to Eastern Bypass)|Fri 8-Fri 16|kangundo_rd_e
+Upper Embakasi|Upper Embakasi|Lower Chokaa|Sat 8-Sat 18|chokaa
+Upper Embakasi|Upper Embakasi|Feroze, MYSA Green, Mowlem, Kwa Mwenje, Umoja 3, KCC, Tononoka|Mon 10-Mon 20, Tue 8-Tue 20|mowlem
+Upper Embakasi|Upper Embakasi|Upper Kayole, Kioyi, Number 20, Dhawabu Primary, Prime Rose, Rasta, Masimba, Maria Hospital, Arrow Web, PEFA, Hope Church|Wed 17-Thu 17|kayole_upper
+Upper Embakasi|Upper Embakasi|Komarocks Ph 3A, Gate 3A, Lower Nyamavilla, Patanisho, Komarocks Infill, Phase 2, Spine Rd, Kayole 2 hospital, Kayole Equity Bank, Mwangaza Pri, lower Nasra|Fri 8-Fri 20|komarock
+Upper Embakasi|Upper Embakasi|Komarocks Ph 2, Sector 2, Gate 8, ACK Church, Forward Travellers, Lower Kayole, Kayole 1, Kayole Bidii, Lower Matopeni, Sharp Corner, Bondeni, Sabasaba|Fri 8-Fri 20|kayole_lower
+Upper Embakasi|Upper Embakasi|Kayole Soweto|Tue 8-Tue 20|kayole_soweto
+Roysambu|Roysambu|Mathare North areas 1-4|Mon 8-Fri 8|mathare_north
+Roysambu|Roysambu|Kenya School of Monetary Studies, De La Rue|Mon 8-Fri 8|ksms
+Roysambu|Roysambu|Kiamaiko, Naivas, Garage and areas along Outering Rd up to Juja Rd junction|Sat 8-Mon 8|kiamaiko
+Roysambu|Roysambu|Utalii College, KPLC training, Traffic HQ, Mathari Hospital, Mathare Police Depot, Kosovo Estate, Mathare 4A, KCA University, GSU HQ, Traffic Police, La Mada, Rafiki/Naivas, NYS Engineering|24/7|mathare_4a|NOTE: mostly institutions, but also lists Kosovo Estate and Mathare 4A housing
+Roysambu|Roysambu|Whole of Pangani (Pangani Girls, shopping centre, Chai Rd, Mlango Kubwa to Oil Libya)|Fri 8-Mon 8|pangani
+Roysambu|Roysambu|Juja Rd (Oil Libya to roundabout), Mathare No. 10, Mau Mau Rd, Huruma, Ngei Estate I & II, Huruma Flats|Thu 8-Fri 8|huruma
+Roysambu|Roysambu|Survey of Kenya and environs|24/7|survey
+Roysambu|Roysambu|Part of Mukima Drive, Utalii Village|Sat 8-Mon 8|mukima
+Roysambu|Roysambu|Thome 5 - Kivuli Lane|Wed 8-Thu 8|thome
+Roysambu|Roysambu|Safari Park Hotel|24/7|safari_park
+Roysambu|Roysambu|TRM, parts of Lumumba Drive, Stone Grove, Shell petrol station, part of Thome 1|Fri 17-Wed 17|trm
+Roysambu|Roysambu|USIU|24/7|usiu
+Roysambu|Roysambu|Garden Estate, Kigwa Rd, Upper Ridgeways, River Drive, Balozi, Muthaiga North, Pipeline estate, Parkside Villas, Hardrock, Thome 5, Windsor Hotel|Thu 8-Thu 20, Fri 8-Fri 17|garden_estate
+Roysambu|Roysambu|Lower Ridgeways (Almasi Villas, Castle Inn, part of Mukima, Stream Dr, Samaki Dr, Mbuni Dr)|Thu 10-Fri 8|ridgeways
+Roysambu|Roysambu|Zimmerman (Base, Zebra, Roysambu Primary, ACK kwa Chief, Canopy)|Wed 8-Wed 20, Thu 8-Thu 20|zimmerman
+Roysambu|Roysambu|Githurai 44 - Kamiti Road line|Mon 8-Mon 17, Tue 10-Tue 20|githurai
+Roysambu|Roysambu|Githurai 44 - Thika Road line|Tue 10-Tue 20, Wed 8-Wed 20|githurai_thika
+Roysambu|Roysambu|Zimmerman Zebra - Thika Road line|Sat 8-Mon 8|zimmerman
+Roysambu|Roysambu|Kamiti Prison|24/7|kamiti
+Roysambu|Roysambu|Bima Rd and Jua Kali in Kahawa West|Mon 9-Tue 9|kahawa_west
+Roysambu|Roysambu|Karura, PNU and Sokoni in Kahawa West|Tue 9-Wed 9|kahawa_west
+Roysambu|Roysambu|Congo, Farmers Choice, Rurie & parts of Northern Bypass towards KU Referral|Wed 9-Thu 9|kahawa_west_n
+Roysambu|Roysambu|KM behind Kenyatta University, Kamae, Kiwanja|Thu 9-Fri 9|kiwanja
+Roysambu|Roysambu|Parts of Rurii Northern Bypass, Majengo near Railways 44 roundabout, Kwa Mchanga, Kiangiciri, Kahawa Soweto, Kahawa West dispensary, parts of Kamuthi|Tue 9-Thu 9|kahawa_soweto
+Roysambu|Roysambu|Jacaranda, Kiamumbi, Kamuthi, Maziwa, KBC and environs|Fri 9-Sat 9|kiamumbi
+Roysambu|Roysambu|Mirema Springs, Canaan, parts of Lumumba Drive, Mirema Drive, Lower Mirema, Mirema Heights|Fri 8-Mon 8|mirema
+Roysambu|Roysambu|Lucky Summer: Kichinjio area|Mon 8-Mon 20|lucky_summer
+Roysambu|Roysambu|Lucky Summer 6 to 6 area|Tue 8-Tue 20|lucky_summer
+Roysambu|Roysambu|Lucky Summer Mwalimu Plaza area|Wed 8-Wed 20|lucky_summer
+Roysambu|Roysambu|Baba Dogo area/industries, Ruaraka Police/Logistics|Mon 8-Mon 20, Tue 8-Tue 20, Wed 9-Wed 21|baba_dogo
+Roysambu|Roysambu|EPZ, PEPSI|24/7|ruaraka_epz
+Roysambu|Roysambu|Kenyatta University, Kahawa Barracks, KU Referral Hospital|24/7|ku
+Roysambu|Roysambu|KIST & Njathaini Rd offtakes (Muthithi Gardens, Gacheche Dr, River View, Starehe Girls, Bustani, Golden Palm, Pickens)|Fri 8-Mon 8|njathaini
+Roysambu|Roysambu|Fourways Junction estate - Lymack Suites|Thu 8-Mon 8|fourways
+Roysambu|Roysambu|Thindigua Quickmart area, K-Mall, Sabis, Delta petrol station, Kentwood|Thu 8-Mon 8|thindigua
+Roysambu|Roysambu|Upper Thindigua - PCEA area|Sat 8-Mon 8|thindigua
+Roysambu|Roysambu|Mid & Lower Thindigua (Laurette School, Riverside, Greenhills, TSAVO)|Thu 17-Sat 8|thindigua
+Roysambu|Roysambu|Thindigua St Mary's ACK Church area|Wed 8-Thu 17|thindigua
+Roysambu|Roysambu|Thindigua GG area towards Windsor roundabout|Tue 8-Wed 8|thindigua
+Roysambu|Roysambu|Thindigua Muteti Centre area|Mon 8-Tue 8|thindigua
+Roysambu|Roysambu|Runda Mumwe & Runda Mhasibu|Mon 10-Mon 17, Wed 10-Wed 17, Fri 10-Fri 17|runda_mumwe
+Roysambu|Roysambu|Nyati Drive, Marurui|Fri 8-Mon 8|marurui
+Roysambu|Transmission offtakes|Areas served by Ngethu offtakes (between Thindigua and Gigiri)|24/7|ngethu_offtake
+Roysambu|Transmission offtakes|Areas served by Ngethu offtakes (between Thuita and Kirigiti)|Thu 10-Fri 10|kirigiti
+Kasarani|Kasarani|Mbinda, Kimsa, Ngomongo & environs side|Mon 9-Tue 9|ngomongo
+Kasarani|Kasarani|Lower Ngumba Estate and environs|Mon 8-Tue 8|ngumba
+Kasarani|Kasarani|Ngomongo, Kimsa, Upper Ngumba, Baptist area, Ngomongo Police Station|Wed 8-Wed 20, Thu 8-Thu 20, Fri 8-Fri 20|ngomongo
+Kasarani|Kasarani|Dandora 2, 3, 4 & 5|Mon 8-Mon 17, Tue 8-Tue 17, Wed 8-Wed 17|dandora
+Kasarani|Kasarani|Dandora Phase 1 & parts of Phase 2|Mon 8-Mon 17, Tue 8-Tue 17|dandora_1
+Kasarani|Kasarani|Kenya Breweries & environs|24/7|kbl
+Kasarani|Kasarani|Sports View, Sports Drive, Chieko, KISE, Seasons, ICIPE, Clay City, Biashara St, City Chicken farm, Kasarani Police, Santon, Upper Hunters, Equity Kasarani, Gituamba|Tue 8-Tue 17, Wed 8-Wed 17|kasarani
+Kasarani|Kasarani|Infinity areas towards Eastern Bypass|Sun 12-Sun 17|kasarani_e
+Kasarani|Kasarani|Maji Mazuri, Mwanamukia, Redsoil, Karura, Mutirithia, Manguo, Mwihike, Progressive, Mwiki Police|Thu 8-Thu 17, Fri 8-Fri 17, Sat 8-Sat 17, Sun 8-Sun 17, Mon 8-Mon 17|mwiki
+Kasarani|Kasarani|Kariobangi North (Kamunde Rd, Light Industries, Komarock Rd)|Sat 8-Sat 17, Sun 8-Sun 17|kariobangi_north
+Kasarani|Kasarani|Njiru Health Centre, Kamatuto, Omega Extension|Mon 8-Mon 17|njiru_hc
+Kasarani|Kasarani|Muigai Inn, Midax, Hurlingham, Lower Chokaa|Thu 8-Thu 17|chokaa
+Kasarani|Kasarani|Mwengenye, Njiru Solace, Saika Estate, Kayole Junction, Saika Flats, Obama, Omega|Sun 8-Sun 17|saika
+Kasarani|Kasarani|Ruai, Sewerage Treatment Plant, Gituamba, Gatuoro and environs|Sat 8-Sat 17, Sun 8-Sun 17|ruai
+Kasarani|Kasarani|Upper Block 10 - shopping centre, Cedar Rd - old line|Tue 8-Tue 17|ruai_block10
+Kasarani|Kasarani|Part of Highway, Stage 26, Lower Block 10, RFH, Greensprings, part of Manyatta, part of Acacia|Tue 8-Tue 17|ruai_block10
+Kasarani|Kasarani|Part of Ruai bypass, Ruai Market, Muhuri Muchiri, Parwa, behind Ruai Police, Cedar Rd, Block 10, Acacia, Manyatta, Kamulu, Kanisani, Kasarani Technical College, Reflector, Brookshine, Ngundu to Athi Primary|Tue 8-Tue 17|kamulu
+Kasarani|Kasarani|Ruai Corners A, B, C, D|Wed 8-Wed 17|ruai
+Westlands|Westlands|Park Rd and environs|Mon 16-Tue 8, Wed 14-Thu 8|park_rd
+Westlands|Westlands|Parts of City Park, Desai Rd, Railway Quarters Ngara, City Park Market, Jamhuri High School|Mon 16-Tue 8, Wed 14-Thu 8|ngara
+Westlands|Westlands|City Park Estate|Mon 11-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20, Thu 8-Thu 20|city_park
+Westlands|Westlands|Gigiri, Whispers Avenue, Village Rd, Village Market, parts of Limuru Rd|Thu 8-Sun 20|gigiri
+Westlands|Westlands|UNEP and U.S. Embassy|Thu 8-Sun 20|unep
+Westlands|Westlands|Old Muthaiga Rd|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20, Thu 8-Thu 20|muthaiga|AMBIG: notice reads "Mon 8am to Fri 8am (day time only)"; daytime read as 8am-8pm
+Westlands|Westlands|Loresho, Kaumoni, Mukabi, Shinyalu, Kibarage and environs|Tue 11-Wed 16|loresho
+Westlands|Westlands|Kaumoni, Loresho Eye Hospital|Tue 11-Wed 16|loresho
+Westlands|Westlands|Kabete Campus|24/7|kabete_campus
+Westlands|Westlands|New Kitisuru, parts of Kirawa Rd and lower Kabete Rd|Sun 10-Mon 10|kitisuru
+Westlands|Westlands|Peponi Rd Redhill link to Thigiri Ridge, Upper and Lower Loresho Crescent|Sun 9-Mon 9|peponi
+Westlands|Westlands|Saunders Close, Farasi Lane, Ngecha Rd, Lake View|Sat 9-Tue 9|nyari
+Westlands|Westlands|International School environs, Kinanda Valley|Sun 10-Wed 10|isk
+Westlands|Westlands|Kinanda Valley, Kihingo Estate & Magnolia|Fri 10-Sun 18|kihingo
+Westlands|Westlands|Hill View Estate|Fri 17-Mon 8|hillview
+Westlands|Westlands|Nyari|Fri 8-Sun 20|nyari
+Westlands|Westlands|New Muthaiga Thigiri|Fri 8-Sun 20|thigiri
+Westlands|Westlands|Kyuna, Kibagare, Spring Valley, Thigiri Ridge, Rosellyne Gardens, Limuru Rd, parts of Lower Kabete Rd|Fri 8-Sun 16|spring_valley
+Westlands|Westlands|Upper Parklands, Mpaka Rd to Masaba Rd junction, Gusii Lane, Ngao Rd, 3rd Parklands, parts of Ring Rd|Mon 8-Mon 20, Tue 8-Tue 20|parklands_upper
+Westlands|Westlands|Upper 2nd Parklands, 1st Parklands, 2nd Parklands, Batubatu|Wed 8-Wed 20, Thu 8-Thu 20|parklands
+Westlands|Westlands|Wangapala Rd, 6th Parklands, Deep Sea, Karura Avenue, Muthaiga and environs|Mon 8-Fri 8|muthaiga_w
+Westlands|Westlands|Lower Waiyaki Way residents: Westlands Rd, Ring Rd Parklands, Muthithi Rd, Chiromo Lane, Pio Gama Pinto, Ojijo, Tausi Lane, Forest Rd, Mtama, Mpaka, Githuri, Westlands, Ngara West|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20, Thu 8-Thu 20|westlands_lower
+Westlands|Westlands|Upper Waiyaki Way, Upper Raphta Rd: Fox Close, Mangu Gardens, Pili Pili Way, Church Rd, Mahiga Mairu, St Michael Rd, Muthangari, DriveGem Court, Pride Inn|Fri 8-Fri 20, Sat 8-Sat 20, Sun 8-Sun 20|westlands_raphta
+Westlands|Westlands|Terrace Close|Wed 8-Wed 20, Thu 8-Thu 20|westlands_terrace
+Westlands|Westlands|Lower Raphta Rd: East Church Rd, Mvuli Rd, Sports Rd, Westlands Ave, David Osiele Rd|Sun 8-Sun 20|westlands_mvuli
+Westlands|Westlands|Waiyaki Way, lower Lantana Rd, Ring Rd, Sports Rd, Westlands Ave, David Osiele Rd, Rehema House, behind Consolata|Fri 8-Fri 20, Sat 8-Sat 20, Sun 8-Sun 20|westlands_mvuli
+Westlands|Westlands|East Church Rd, 77, Pearls and environs|Sun 9-Sun 20|westlands_mvuli
+Westlands|Westlands|Lower East Church Rd and Lower Raphta Rd, upper Lantana Rd incl. Hotel Riverview|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20|westlands_lantana
+Westlands|Westlands|Lower General Mathenge (between Peponi Rd and Ring Rd)|Wed 8-Thu 8|mathenge
+Westlands|Westlands|Upper General Mathenge (Peponi Rd to Lower Kabete Rd): Donyo Sabuk, Lower Kabete Lane, parts of Peponi Rd and Peponi Grove|Mon 8-Tue 20|mathenge_upper
+Westlands|Westlands|Eldama Ravine|Tue 8-Wed 8|eldama_ravine
+Westlands|Westlands|Upper Brookside (Waiyaki Way to Brookside junction), Muguga Green, Brookside Gardens|Fri 8-Fri 20, Sat 8-Sat 20, Sun 8-Sun 20|brookside
+Westlands|Westlands|Lower Brookside (Brookside junction to Lower Kabete Rd)|Fri 8-Fri 20, Sat 8-Sat 20, Sun 8-Sun 20|brookside
+Westlands|Westlands|Kabarsiran, Tamarind Gardens, Elite Gardens, Jipe Close, Millie Court, Krishna Heights, Musa Gitau Rd|Sun 9-Sun 20|kabarsiran
+Westlands|Westlands|Lower Kabarsiran, Kabarsiran Close, Manyani East and West, parts of James Gichuru Rd|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20|kabarsiran
+Westlands|Westlands|Lower Waruku and environs|Sun 8-Sun 20, Mon 8-Mon 20|waruku
+Westlands|Westlands|Upper Waruku and environs|Tue 8-Tue 20, Wed 8-Wed 20|waruku
+Westlands|Westlands|Kangemi, Mountain View Estate, Thiongo Rd, Water Front, Loresho Springs|Wed 8-Wed 20, Thu 8-Thu 20|kangemi
+Westlands|Westlands|Runda Evergreen, Runda Flame Tree up to Baobab St, Githogoro estates|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20, Thu 8-Thu 20|runda|AMBIG: last window reads "Thur 8am to Thur 8am"; read as 8pm
+Westlands|Westlands|Tala Rd and environs|Wed 8-Fri 8|tala_rd
+Westlands|Transmission offtakes|Sasumua offtakes under Karuri, Kiambu and Githunguri water cos. (Sasumua to International School)|Sat 10-Sun 10|sasumua_offtake
+Westlands|Transmission offtakes|Sasumua offtakes (International School to Kabete)|Sun 10-Mon 10|isk_kabete
+Westlands|Transmission offtakes|Tate Close and International School|Sun 10-Mon 10|isk
+Lower Embakasi|Corridor 1|Diamond Park II & III, Reliance, Banquers Estate, Winners Chapel|Mon 8-Mon 16, Tue 8-Wed 16|diamond_park
+Lower Embakasi|Corridor 1|Autosterile & environs|24/7|autosterile
+Lower Embakasi|Corridor 1|Mombasa Rd, Eagle Plains, Sameer, GM, KPA, Maasai Rd, Imara Daima, Muimara, Villa Franca, Sunrise Park, Mukuru AA, Mukuru kwa Reuben, Pipeline Estate|Mon 8-Mon 14, Tue 8-Wed 12|imara_daima
+Lower Embakasi|Corridor 1|Simba Villa, Embakasi Village, Jua Kali, Embakasi Police, Skylight, KSA Kabansora, Plot 10, North Airport Rd, Transami, Unique estate, Kitindo, Spinners, Caribbean, Catherine Ndereva Rd|Tue 8-Tue 20, Wed 8-Wed 17|embakasi_village
+Lower Embakasi|Corridor 1|Baraka Estate|Tue 8-Wed 17|baraka|NOTE: The Star lists Baraka Estate as 24/7; the notice image shows Tue 8am-Wed 5pm
+Lower Embakasi|Corridor 1|EPZ (Athi River), Mavwasco|24/7|athi_epz
+Lower Embakasi|Corridor 2|Umoja 1 Peacock, PCEA Umoja 1 mkt, County offices, Deliverance Church, Whitehouse, Umoja 1 A-K, Benrose, Seabot|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20|umoja1
+Lower Embakasi|Corridor 2|Manyanja Rd, Harambee Sacco Estate, Greenfields estate|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20, Thu 8-Thu 20|manyanja
+Lower Embakasi|Corridor 2|Tena Estate, Umoja 1 M-Q, Sector 3 Emaus, Tumaini, Sango|Tue 9-Tue 20, Wed 9-Wed 20, Thu 8-Thu 20|tena
+Lower Embakasi|Corridor 2|Umoja Sector 1/2, 4/5, SDA, Mosque, Chanus, Premier, Unity, Nabuto|Fri 8-Fri 20|umoja
+Lower Embakasi|Corridor 2|Old and New Donholm, Sunrise Estate, Savannah, Greenfields A|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20|donholm
+Lower Embakasi|Corridor 2|Nyayo Embakasi, Tassia, parts of Fedha 1 & 2, Kwa Ndege, Kware Rd, Avenue Park 1 & 2, Lower Plot 10, Tumaini flats, Lexo|Sat 8-Mon 16|tassia
+Lower Embakasi|Corridor 3|Donholm Phase 5F & 8, Phase 5G east, Oyester, Calin School, Green Span Estate, Greenspan Mall, Umoja II, Umoja Zone 8|Sat 8-Sat 17, Mon 8-Mon 17|greenspan
+Lower Embakasi|Corridor 3|JKIA, Coca-Cola (Embakasi) & environs|24/7|jkia

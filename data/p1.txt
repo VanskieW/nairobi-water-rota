@@ -1,0 +1,134 @@
+# region|zone|area|schedule|loc
+# schedule: comma-separated windows "Day H[:MM]-Day H[:MM]" (24h); "24/7"; "LP " prefix = low pressure
+Dagoretti|Riverside|Riverside (Chiromo to Prime Bank)|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20|riverside_e
+Dagoretti|Riverside|Riverside (Ring Road to Kirichwa Groove)|Tue 8-Tue 20|riverside_e
+Dagoretti|Riverside|Riverside (Kirichwa Groove to Riverside Lane)|Wed 8-Wed 20, Thu 8-Thu 20|riverside
+Dagoretti|Riverside|Riverside (Riverside Lane to German Embassy)|Fri 8-Fri 20, Sat 8-Sat 20|riverside
+Dagoretti|Riverside|Riverside (German Embassy to Strathmore School)|Sun 8-Sun 20, Mon 8-Mon 20|riverside_w
+Dagoretti|Lavington|Jacaranda Rd, Muthangari Gardens, Muthangari Close, Vanga Rd|Tue 8-Tue 20, Thu 8-Thu 20|lavington_muthangari
+Dagoretti|Lavington|Gitanga Rd (Muthangari Gardens to Kingara Rd)|Fri 8-Fri 20, Sat 8-Sat 20|lavington_gitanga
+Dagoretti|Lavington|Gitanga Rd (Mararo Junction to Muthangari Gardens)|Tue 8-Tue 20, Thu 8-Thu 20|lavington_gitanga
+Dagoretti|Lavington|Upper Kunde Rd|Tue 8-Tue 20|lavington_kunde
+Dagoretti|Lavington|Middle Kunde Rd|Thu 8-Thu 20|lavington_kunde
+Dagoretti|Lavington|Lower Kunde Rd|Sun 8-Sun 20|lavington_kunde
+Dagoretti|Lavington|Upper Hedred Rd, Mbaazi Rd, Masanduku Lane, Leloghi Gardens|Fri 8-Fri 20|lavington_hendred
+Dagoretti|Lavington|Part of Oledume Rd (Mararo Rd to Oledume Rd and environs)|Fri 9-Fri 20, Sat 9-Sat 20|lavington_oledume
+Dagoretti|Lavington|Korosho Rd, Lower Hedred Avenue|Sat 9-Sat 20, Sun 9-Sun 20|lavington_hendred
+Dagoretti|Lavington|Hatheru Rd and environs|Wed 9-Wed 20|lavington
+Dagoretti|Lavington|Chalbi Drive, Convent Drive|24/7|lavington_convent
+Dagoretti|Lavington|King'ara Rd, King'ara Close, Mbaazi and environs|Thu 9-Thu 20|lavington_kingara
+Dagoretti|Lavington|Riara Rd and environs|Sun 12-Sun 20, Mon 8-Mon 20|lavington_riara
+Dagoretti|Kileleshwa|Gatundu Rd (between Oleguruoni & Siaya Rd)|Mon 9-Mon 20|kileleshwa_w
+Dagoretti|Kileleshwa|Gatundu Rd (between Gatundu/Siaya & Kandara/Olekajuado)|Tue 9-Tue 21|kileleshwa_w
+Dagoretti|Kileleshwa|Kandara Rd (Min-Supermarket & Gichugu Rd junction)|Wed 9-Sat 20|kileleshwa
+Dagoretti|Kileleshwa|Ole Kajuado Rd/Kandara junction to Kandara Rd Min Supermarket|Sun 9-Sun 20|kileleshwa
+Dagoretti|Kileleshwa|Upper Gichugu Rd (Durham Rd & Kieni Rd)|Tue 9-Tue 20, Wed 8-Wed 20|kileleshwa_gichugu
+Dagoretti|Kileleshwa|Middle Gichugu Rd (Durham Rd junction to Ole Kajuado junction)|Thu 9-Thu 20, Fri 8-Fri 20|kileleshwa_gichugu
+Dagoretti|Kileleshwa|Lower Gichugu Rd (Ole Kajuado junction to Mandera Rd junction)|Sat 9-Sat 20, Sun 8-Sun 20, Mon 8-Mon 20|kileleshwa_gichugu
+Dagoretti|Kileleshwa|Upper Mandera Rd (Quick Matt to Mandera/Gatundu junction & environs)|Tue 9-Tue 20|kileleshwa_mandera
+Dagoretti|Kileleshwa|Lower Mandera Rd (Quick Matt to Kasuku Centre)|Wed 9-Wed 20|kileleshwa_mandera
+Dagoretti|Kileleshwa|Mazeras Rd, parts of Mbooni Rd and parts of Suguta|Sat 10-Sat 20, Sun 8-Sun 20|kileleshwa_suguta
+Dagoretti|Kileleshwa|Mugoiri/Suguta junction to Suguta/Mbooni junction (Bijami Court)|Mon 10-Mon 20|kileleshwa_suguta
+Dagoretti|Kileleshwa|Suguta/Mbooni junction to Suguta/Makueni junction|Tue 10-Tue 20, Wed 8-Wed 20|kileleshwa_suguta
+Dagoretti|Kileleshwa|Upper Othaya Rd/parts of Kaputei left hand & environs|Fri 9-Fri 20, Sat 8-Sat 20|kileleshwa_othaya
+Dagoretti|Kileleshwa|Parts of Kaputei (right hand)|Wed 9-Wed 20, Thu 8-Thu 20|kileleshwa_othaya
+Dagoretti|Kileleshwa|Lower Laikipia Rd (Bellways to Laikipia Close & environs)|Sat 10-Sat 20, Sun 8-Sun 20|kileleshwa_laikipia
+Dagoretti|Kileleshwa|Lower Laikipia Rd (River Gardens to Ring Rd junction & environs)|Mon 10-Mon 20, Tue 8-Tue 20|kileleshwa_laikipia
+Dagoretti|Kileleshwa|Middle Laikipia Rd (Laikipia Close to Migori Rd junction)|Wed 10-Wed 20|kileleshwa_laikipia
+Dagoretti|Kileleshwa|Upper Laikipia Rd, Laikipia Villas, Kasuku Centre, Kileleshwa Police Station|Thu 9-Thu 20, Fri 8-Fri 20|kileleshwa_laikipia
+Dagoretti|Kileleshwa|Githunguri Rd (Lower Civil Servant Quarters)|Mon 10-Mon 20, Tue 8-Tue 20|kileleshwa_githunguri
+Dagoretti|Kileleshwa|Githunguri Rd (Upper Civil Servant Quarters)|Wed 10-Wed 20, Thu 8-Thu 20|kileleshwa_githunguri
+Dagoretti|Kileleshwa|Upper Githunguri Rd (Gate A Civil Servant Quarters to Githunguri Close)|Fri 10-Fri 20, Sat 8-Sat 20, Sun 8-Sun 20|kileleshwa_githunguri
+Dagoretti|Kileleshwa|Lower Githunguri Rd & environs|Fri 10-Fri 20|kileleshwa_githunguri
+Dagoretti|Kileleshwa|James Gichuru Rd and environs, Mbambane Rd|Mon 8-Mon 20, Tue 8-Tue 20, Wed 8-Wed 20, Thu 8-Thu 20, Fri 8-Fri 20, Sat 8-Sat 20|james_gichuru
+Dagoretti|Kileleshwa|DOD and environs|24/7|dod
+Dagoretti|Kileleshwa|St George's School and environs|24/7|st_georges
+Dagoretti|Kileleshwa|Tembere Rd & environs|Wed 10-Wed 20, Thu 8-Thu 20|kileleshwa
+Dagoretti|Kilimani|Ralph Bunche Rd, 1st-5th Ngong Avenues, parts of Argwings Kodhek Rd|Mon 8-Mon 20, Thu 8-Thu 20|upperhill_ralph
+Dagoretti|Kilimani|UoN and customers along Mamlaka line, Valley Road|24/7|uon_mamlaka
+Dagoretti|Kilimani|Lenana Rd, parts of Chaka Rd, Galana, Kayweh, Lower Chania, Jabavu, Mutito Andei, Theta Lane, Makuyu Lane, Kitale Lane, Denis Pritt, Maalimu Juma, parts of Wood Ave, Woodland Lane, Tigoni, Timau, Kasuku, parts of Kindaruma, George Padmore, parts of Ngong Rd & Kabarnet|Mon 12-Thu 7|kilimani_lenana
+Dagoretti|Kilimani|Parts of Kindaruma Rd to Ring Rd, Argwings Kodhek (Chaka to Rose Ave), George Padmore Lane, Lower Chania Rd, Kamburu Drive|Sun 8-Thu 15|kilimani_kindaruma
+Dagoretti|Kilimani|Argwings Kodhek (Chaka to Hurlingham), Hurlingham shopping centre, Mtito Andei, Kindaruma, Rose Ave, Lower George Padmore, Daystar University, Denis Pritt, Coptic Hospital|Mon 8-Sat 8|hurlingham
+Dagoretti|Kilimani|Junction of Ole Dume Rd/Argwings Kodhek to Kirichwa Rd, Lower Muringa Rd|Mon 8-Sat 9|kilimani_oledume
+Dagoretti|Kilimani|Marcus Garvey, Yaya Centre, Ring Road, Wood Avenue, Upper Chania, Menelik, Lower Muringa, Kirichwa Rd|Mon 9-Wed 7|yaya
+Dagoretti|Kilimani|Part of Argwings Kodhek (Oledume to Elgeyo Marakwet), Lower Ndemi, Elgeyo Marakwet, Kilungu, Elgeyo North, parts of Kilimani Rd|Thu 9-Fri 7|kilimani_elgeyo
+Dagoretti|Kilimani|Komu Lane, Abi Allan, Kilimani Primary, upper Kindaruma & Wood Ave, Riara Rd (Makindi to King'ara), Mbaazi, upper Hendred, upper Kunde, parts of Lower Jamhuri, parts of Adams Arcade, Ndemi & upper Kilimani Rd, Menelik Rd|Fri 9-Fri 17|kilimani_ndemi
+Dagoretti|Kilimani|Chania Avenue, Kindaruma Rd, parts of Yaya Ring Rd, Lower Menelik Rd|Tue 9-Wed 6|kilimani_chania|AMBIG: notice reads "Tue 9:00am to Tue 6:00am"; read as ending Wed 6am, like nearby Kilimani overnight windows
+Dagoretti|Kilimani|Daystar and environs|24/7|daystar
+Dagoretti|Kilimani|Wood Avenue, Wood Gardens, Menelik Hospital, parts of Kirichwa Rd and Lower Muringa Rd|Wed 8-Wed 20|kilimani_wood
+Dagoretti|Kilimani|Riara Rd (Makindi Rd to Oledume Rd)|Fri 9-Fri 16|lavington_riara
+Dagoretti|Dagoretti/Kawangware|Nyakinyua Rd, Lower Kabiria, Wanyee Close, Ngotho Rd, Lepic School, parts of Kikuyu Rd, Satellite|Wed 8-Wed 20|kabiria
+Dagoretti|Dagoretti/Kawangware|Naivasha Rd, Ngong Rd, Dagoretti Corner, Santack Estate, Suna 1&2, Riara Rd, Kombo and environs, Ngando|Wed 8-Wed 20|dagoretti_corner
+Dagoretti|Dagoretti/Kawangware|Lower Gitanga Rd, parts of Kawangware, Sunset Estate, Sohill City estates|Tue 8-Tue 20|kawangware_e
+Dagoretti|Dagoretti/Kawangware|Kawangware 56 & 46, Congo, lower parts of Macharia Rd|Thu 7-Thu 19|kawangware
+Dagoretti|Dagoretti/Kawangware|Kagira, Kagondo, Muhuri Rd, Upper Kabiria, Mithonge, Kamwanya, Kahuho Rd, Ngina Rd, Kikuyu Rd, Waithaka, Ndwaru Rd|Thu 12-Sun 12|waithaka
+Dagoretti|Dagoretti/Kawangware|Upper Waithaka, Gachui, Kirigo, Dagoretti Market and Mariguini|Fri 18-Sat 18|dagoretti_market
+Dagoretti|Dagoretti/Kawangware|Kiuru, Kinoo, 87, Uthiru Shopping Centre and environs|Sun 12-Thu 12|kinoo
+Dagoretti|Dagoretti/Kawangware|Uthiru Muthua area|Thu 18-Fri 17|uthiru
+Dagoretti|Dagoretti/Kawangware|NITD, Uthiru, Waiyaki Way around Triton petrol station|Tue 10-Thu 12|uthiru
+Dagoretti|Dagoretti/Kawangware|Parts of King'ara Rd, Amboseli Rd, Gitanga Rd - Gitanga Estate|Thu 8-Thu 20|lavington_gitanga
+Dagoretti|Dagoretti/Kawangware|Muchugia Rd, Mutego, Mutuini and environs|Fri 8-Fri 20, Sat 8-Sat 20, Mon 8-Mon 18|mutuini
+Dagoretti|Dagoretti/Kawangware|Gatina and environs|Sat 8-Sat 20, Sun 8-Sun 20, Tue 8-Tue 20|gatina
+Dagoretti|Dagoretti/Kawangware|Mutego and Ngando offtakes|Mon 8-Mon 20|ngando
+Dagoretti|Dagoretti/Kawangware|Kabiria Road offtake|Tue 8-Tue 20|kabiria
+Dagoretti|Dagoretti/Kawangware|Ndwaru Road offtake|Wed 8-Wed 20|ndwaru
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Ngong Rd (Muchai Drive to Ngong Hills Hotel), Maziwa Gardens|Wed 8-Wed 20|ngong_rd_mid
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Bishop Magua, Kabarnet Rd, parts of Joseph Kangethe Rd|Fri 8-Sun 8|kabarnet
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Muchai Drive (Ngong Rd to Mbaruk Rd)|Sat 8-Sun 8|muchai
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Joseph Kangethe Rd (Moi Girls and environs)|Wed 8-Wed 20|joseph_kangethe
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Woodley (around Toi Mkt - Kinagop Rd), Toi environs, Woodley Court|Wed 8-Wed 20|woodley
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Makina and Karanja Rd & environs|Thu 8-Thu 20|kibera_makina
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Middle Jamhuri Phase 2 (Jamhuri 1 to Coca-Cola stage - Onono)|Wed 8-Wed 20|jamhuri
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Jamhuri Phase 1|Fri 8-Fri 20|jamhuri
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Lower Jamhuri Phase 2 (Coca-Cola stage to Prisons Quarters - Amina)|Mon 9-Mon 20|jamhuri
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Harlequins & environs|Mon 9-Mon 20|harlequins
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Ngong Rd (City Mortuary to Muchai Drive), Forces Memorial, Mbagathi Way, Sunview, parts of Adams Arcade, part Woodley, Ngumo West, Golf Course I & II, Ngumo Nera, Ngong Rd (Muchai - Kabarnet)|Mon 10-Thu 10|ngumo
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Upper Hill Rd, Capital Hill, Mara Rd, Kilimanjaro Rd, parts of Hospital Rd, Ragati Rd, Lower Hill Rd, Longonot Rd|Mon 8-Mon 20, Thu 8-Thu 20|upperhill
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Upper Hill areas of Matumbato, Kiambere, Masaba, Mawenzi Rd, parts of Hospital Rd, Kenya Rd, Elgon Rd|24/7|upperhill_matumbato
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Kenyatta Hospital|24/7|knh
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Lower Fort Jesus (Carwash to Flats)|Mon 8-Mon 20|fort_jesus
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Middle Fort Jesus (Flats to Little Prince)|Sat 9-Sat 20|fort_jesus
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Upper Fort Jesus (Little Prince to NCWSC office)|Sun 8-Sun 20|fort_jesus
+Lang'ata|Ngong Rd/Kibera/Jamhuri|NCWSC office to Joseph Kangethe Rd|Wed 9-Wed 20|joseph_kangethe
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Kinoo Rd/Joseph Kangethe junction - Togo Flats|Wed 8-Wed 20|joseph_kangethe
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Kang'ethe Greens (Upper Flats)|Sat 8-Sat 20, Sun 8-Sun 20|joseph_kangethe
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Ngong Rd (DoubleTree, Kirichwa Lane, behind Green House, Adams Arcade)|Tue 9-Tue 20|adams
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Ngong Rd (Adams Arcade - Ndemi Lane)|Mon 8-Mon 20|adams
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Kibera Lindi, Kambi Muru, Silanga, parts of Gatwekera, Kibera Plaza, Makini|Tue 8-Tue 20, Thu 8-Thu 20|kibera_lindi
+Lang'ata|Ngong Rd/Kibera/Jamhuri|KEMRI offices, Highview 1&2, Kenyatta Market and environs|Thu 8-Thu 20, Fri 8-Fri 18|kenyatta_market
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Olympic, Kibera Kianda, parts of Gatwekera, Ayany, Karanja Rd, Kibera Mwembeni, Makongeni|Sat 8-Sat 20, Sun 8-Sun 12|kibera_olympic
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Upper Olympic|Sat 8-Sat 20|kibera_olympic
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Lower Olympic|Tue 8-Tue 20|kibera_olympic
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Ayany, parts of Jamhuri II|Sun 9-Sun 20, Mon 8-Mon 20|ayany
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Highrise (blocks regulated within)|Sat 8-Sun 20|highrise
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Kibera (Kwa DC, Makina Lindi)|Thu 17-Fri 8|kibera_makina
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Kibera Soweto|Sat 10-Mon 10|kibera_soweto
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Parts of Kibera Laini Saba|Thu 10-Mon 10|kibera_lainisaba
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Forces Memorial, Mbagathi Hospital and environs|Sun 16-Thu 16|mbagathi
+Lang'ata|Ngong Rd/Kibera/Jamhuri|KEMRI Flats - Mbagathi Way|Mon 18-Tue 6, Wed 18-Thu 6|mbagathi
+Lang'ata|Ngong Rd/Kibera/Jamhuri|Kibera Forest line 24" ISR|Sat 8-Sat 20, Sun 8-Sun 12, Tue 8-Tue 20, Thu 8-Thu 20|kibera_forest
+Lang'ata|Lang'ata|Dam 1 Estate, Airport View Est, Blue Sky, Jonathan Gloag, Nairobi West Prison, Thomas Barnardo's, Phenom Estate|Sat 8-Sun 6|langata_dam
+Lang'ata|Lang'ata|Dam 2 Estate, Deliverance Church, Airport View Est, Blue Sky, Jonathan Gloag, Nairobi West Prison, Thomas Barnardo's|Sun 8-Mon 8|langata_dam
+Lang'ata|Lang'ata|Sunvalley 1 & 2, KMA, St Mary's, Moi Estate, Ngei 1, Amiani Crescent, Kalobot Rd|Fri 8-Fri 16|sunvalley
+Lang'ata|Lang'ata|Uhuru Gardens 1 & 2, Civil Servants, Royal Park|Mon 8-Mon 20|uhuru_gardens
+Lang'ata|Lang'ata|Rubia, Masai, Onyonka, Jambo, Camp David, Akiba, KRA Houses, Ngei 2, Lower Royal Park|Tue 8-Tue 20|onyonka
+Lang'ata|Lang'ata|NHC, Jonathan Ngeno, Breeze, Chelsea Marina and environs|Wed 8-Wed 20|ngeno
+Lang'ata|Lang'ata|Southlands estate (Jordan, Sinai, Genesis, Amani, Kwetu, Southend courts), Southland Kijiji, Park 1, Ngei 2 Extension|Thu 8-Thu 20|southlands
+Lang'ata|Lang'ata|Swaminarayan, Lang'ata Barracks|Fri 16-Fri 20|langata_barracks
+Lang'ata|Lang'ata|Madaraka, Hima Gardens and Siwaka|Fri 8-Fri 20|madaraka
+Lang'ata|Lang'ata|Funguo Estate, Akila 2 & environs|Thu 16-Sun 16|akila
+Lang'ata|Lang'ata|Monali, Midland, NHC, Mai Mahiu Rd, Quick Estate, Hamayun, Heshima Gardens, Akila 1, Space Apartments, Wilson Airport, Lower Akiba United|Tue 8-Tue 18, Wed 8-Wed 20|mai_mahiu
+Lang'ata|Lang'ata|South C environs, Mugoya, Halai, Amana, Kewi, Green Estate, Leeks Court, Sakaso, Ash Gate, Ruby, Asilia, Ridge View, Leeban A, Five Star, Parkview, Upper Akiba United, parts of Nairobi West, Miller, Civil Servants, Ole Shapara, Popo Rd, KBS, NEMA|Wed 12-Thu 8|south_c
+Lang'ata|Lang'ata|Phenom Park|Fri 18-Sat 6|phenom
+Lang'ata|Lang'ata|China Gardens, Phenom Estate, Rivonia, Carnivore, Trident and Westpark estates|Sun 8-Sun 17|carnivore
+Lang'ata|Lang'ata|Rangers Court, Leeban B|Thu 20-Fri 8, Fri 20-Sat 8|south_c_w
+Lang'ata|Lang'ata|Parts of Nairobi West and environs|Tue 9-Wed 11|nairobi_west
+Lang'ata|Lang'ata|Nairobi West shopping centre and environs|24/7|nairobi_west_sc
+Lang'ata|Lang'ata|KPA Flats|Wed 8-Thu 6|kpa_flats
+Lang'ata|Karen|Bogani East, Muiri Lane, Forest Edge, Mukinduri, Muricho, Mukoma, Kisembe East, Magadi Rd, Ndorobo, Kikeni, Ndovu, Kifaru, Tandara, Mutamaiyo, Mundenderu, Kikeni Close, Korongo, Swara Lodge, Quere Lane|Sat 11-Sat 20, Sun 8-Sun 20|karen_bogani
+Lang'ata|Karen|Lang'ata South Rd, Mukoyeti West/East/Rd, May East, Dalat, Royale, Kuwinda Rd, Kufuga Rd|Sat 11-Sat 20, Sun 8-Sun 20|karen_langata_south
+Lang'ata|Karen|Ndege Road, Ndege Lane, Ndege Road 58|Sat 11-Sat 20, Sun 8-Sun 20|karen_ndege
+Lang'ata|Karen|Ololua, Windy Ridge, Kerarapon, Three Dee Lane, Mutero Rise, Mwitu Rd, Jogoo Rd, Ngong View, KCB|Sun 8-Sun 20|karen_kerarapon
+Lang'ata|Karen|Lower Koitobos, Upper Twiga Hill, Ushirika, Masai West, Milima, Simba Hill, Dik Dik, Lamwia, Giraffe Centre, Tumbili, Macushla, Bogani Rd, Nzohe, Kasuku, Kwarara, Masai Lane, Karen Rd offtakes, Marist, Hillcrest, Fair Acres, Karen Ridge, Dagoretti Rd, Warai, Rhino Park, Miotoni, Nandi Rd, World Vision, Kabwagi, Karen Plains, Silanga Rd, Kumbe, Comboni, Mbagathi Ridge, Pellisoli|Sat 11-Sat 20, Sun 8-Sun 20|karen
+Central|Central|CBD|Mon 8-Thu 16, LP Thu 16-Mon 8|cbd
+Central|Central|Dunga Rd and environs, National Water|Mon 8-Thu 16, LP Thu 16-Mon 8|dunga_rd

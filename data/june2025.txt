@@ -1,0 +1,276 @@
+# index|June 2025 schedule (blank = not listed or unclear in the June 2025 PDF)
+0|Mon 12-Fri 12
+1|Tue 12-Thu 12
+2|Thu 12-Sat 12
+3|Sat 12-Mon 12
+4|Sat 12-Mon 12
+6|Fri 12-Mon 12
+8|Tue 8-Wed 8
+9|Thu 9-Fri 8
+10|Sun 8-Mon 8
+11|Fri 9-Sat 12
+12|Fri 12-Sun 12
+14|Wed 8-Thu 8
+15|24/7
+16|Thu 8-Fri 8
+17|Fri 9-Fri 16
+18|Mon 9-Tue 9
+19|Tue 9-Wed 9
+20|Wed 9-Sun 9
+21|Sun 9-Mon 9
+22|Tue 9-Thu 9
+23|Thu 9-Sat 9
+24|Sat 9-Tue 9
+25|Tue 9-Wed 9
+27|Sat 10-Mon 10
+28|Mon 10-Tue 10
+29|Tue 10-Thu 12
+30|Fri 12-Sun 9
+31|Wed 9-Fri 10
+32|Sat 10-Mon 10
+33|Mon 10-Wed 9
+34|Wed 10-Thu 10
+35|Thu 12-Sat 12
+36|Mon 10-Wed 10
+37|Wed 10-Fri 10
+38|Fri 10-Mon 10
+39|Fri 10-Sat 10
+40|Mon 6-Sun 6
+41|24/7
+42|24/7
+43|Wed 10-Fri 10
+44|Mon 8-Mon 20, Thu 8-Thu 20
+45|24/7
+46|Mon 12-Thu 7
+47|Sun 8-Thu 15
+48|Mon 8-Sat 8
+49|Mon 8-Sat 9
+50|Mon 9-Wed 7
+51|Thu 9-Fri 7
+52|Fri 9-Fri 17
+53|Tue 9-Wed 6
+54|24/7
+55|Tue 18-Wed 9
+56|Fri 9-Fri 16
+57|Tue 5-Tue 17
+58|Tue 19-Wed 16
+59|Wed 19-Thu 7
+60|Thu 7-Thu 19
+61|Thu 12-Sun 12
+62|Thu 18-Fri 12
+63|Sun 12-Thu 12
+64|Thu 18-Fri 17
+65|Tue 10-Thu 12
+66|Thu 8-Fri 13
+67|Thu 18-Mon 18
+68|Fri 12-Sun 12, Tue 12-Wed 12
+69|Mon 8-Thu 17
+70|Mon 8-Thu 17
+71|Mon 8-Thu 17
+72|Wed 9-Thu 9
+73|Fri 8-Sun 8
+74|Sat 12-Sun 13
+75|Wed 8-Thu 8
+76|Wed 9-Thu 9
+77|Thu 9-Fri 9
+78|Wed 8-Thu 8
+79|Fri 17-Sat 6
+80|Mon 9-Tue 8
+81|Mon 9-Tue 8
+82|Mon 10-Thu 10
+83|Mon 8-Mon 20, Thu 8-Thu 20
+84|24/7
+85|24/7
+86|Mon 8-Tue 8
+87|Sat 9-Sat 18
+88|Sun 8-Sun 16
+89|Wed 9-Thu 8
+90|Fri 16-Sat 8
+91|Sat 8-Mon 8
+92|Tue 9-Wed 9
+93|Mon 8-Tue 8
+94|Tue 9-Thu 12
+95|Wed 18-Fri 18
+96|Sat 10-Sun 9
+97|Fri 18-Sun 8
+98|Tue 6-Wed 8
+99|Sun 9-Tue 9
+100|Sat 8-Sun 20
+101|Thu 17-Fri 8
+102|Sat 10-Mon 10
+103|Thu 10-Mon 10
+104|Sun 16-Thu 16
+105|Mon 18-Tue 6, Wed 18-Thu 6, Fri 18-Sat 6
+106|Sat 7-Sun 11, Tue 7-Wed 7, Thu 7-Fri 7
+107|Sat 8-Sun 6
+108|Sun 8-Mon 8
+109|Sun 11-Sun 17
+110|Sun 18-Mon 12
+111|Mon 17-Tue 7
+112|Wed 10-Thu 7
+113|Fri 20-Sat 7
+115|Fri 8-Fri 20
+116|Thu 16-Sun 16
+117|Tue 8-Tue 18, Wed 8-Wed 20
+118|Wed 16-Thu 8
+119|Mon 20-Tue 6
+120|Sun 7-Sun 17
+121|Thu 20-Fri 8, Fri 20-Sat 8
+122|Tue 9-Wed 11
+123|24/7
+124|Wed 6-Thu 6
+125|Thu 14-Mon 18
+126|Thu 14-Mon 18
+127|Thu 14-Mon 18
+128|Sat 8-Sat 17, Mon 8-Mon 17
+129|Thu 14-Mon 18
+130|24/7
+131|24/7
+132|Mon 8-Mon 16, Tue 8-Wed 16, Thu 8-Fri 17, Sun 16-Mon 8
+133|Mon 8-Wed 8
+134|Tue 8-Wed 16, Thu 8-Sat 8
+135|Mon 9-Mon 16, Tue 9-Wed 16, Sun 8-Mon 8
+136|Mon 9-Wed 10
+137|Tue 9-Wed 8
+138|Mon 8-Thu 10
+139|Wed 8-Fri 10
+140|Thu 18-Sat 10
+142|Sat 10-Sun 12
+143|Sun 10-Sun 18
+144|Fri 8-Tue 18
+145|Thu 8-Fri 8
+146|Thu 8-Fri 8
+147|24/7
+148|Sat 9-Mon 8
+149|24/7
+150|24/7
+151|Mon 9-Mon 16, Tue 8-Wed 16, Thu 8-Thu 16
+152|Mon 9-Mon 16, Tue 8-Wed 15, Fri 8-Mon 8
+153|24/7
+154|Wed 16-Fri 17
+155|24/7
+156|Sat 8-Mon 8
+157|Sat 8-Wed 8
+158|Sun 17-Tue 17
+159|Fri 17-Sat 9
+160|Wed 8-Fri 8
+161|Sat 16-Sun 16
+162|Sun 20-Mon 17
+163|Thu 16-Fri 9
+164|Thu 8-Thu 16
+165|Fri 8-Fri 16
+167|Mon 10-Thu 8
+168|Thu 8-Thu 17
+169|Fri 17-Sat 8
+170|Fri 8-Fri 16
+171|Mon 8-Wed 5
+172|Mon 8-Fri 8, Sat 8-Mon 8
+173|24/7
+174|Mon 8-Wed 8
+175|24/7
+176|Fri 8-Tue 20
+177|Thu 8-Fri 8
+178|24/7
+179|Sat 8-Mon 8
+180|Wed 8-Thu 8
+181|24/7
+183|24/7
+184|Wed 8-Fri 8
+185|Thu 10-Fri 8
+186|Mon 8-Wed 8
+187|Wed 8-Fri 8
+188|Tue 8-Thu 8, Sat 8-Mon 8
+189|Tue 8-Thu 8, Sat 8-Mon 8
+190|24/7
+191|Tue 9-Thu 9
+192|Thu 9-Fri 9
+193|Fri 9-Sat 14
+195|Tue 9-Thu 9
+196|Sat 14-Mon 9
+197|Fri 8-Mon 8
+201|24/7
+202|24/7
+203|24/7
+204|24/7
+205|Thu 8-Mon 8
+206|24/7
+207|Sat 8-Mon 8
+208|Thu 17-Sat 8
+209|Wed 8-Thu 17
+210|Tue 8-Wed 8
+211|Mon 8-Tue 8
+212|Mon 10-Mon 17, Wed 10-Wed 17, Fri 10-Fri 17
+213|Fri 8-Mon 8
+214|24/7
+215|Thu 10-Fri 10
+216|Mon 9-Tue 9
+217|Mon 8-Tue 8
+219|Sun 17-Thu 8
+220|Mon 8-Wed 8
+221|24/7
+222|Mon 16-Wed 16
+223|Sun 8-Sun 17
+224|Sun 17-Mon 16
+225|Sat 8-Mon 8
+226|Sun 17-Mon 16
+227|Wed 17-Thu 12
+228|Sat 17-Sun 17
+229|Sat 8-Sun 12
+230|Thu 12-Fri 8
+231|Fri 8-Fri 16
+232|Wed 16-Thu 12
+234|24/7
+235|24/7
+236|Mon 11-Fri 11
+237|Thu 8-Sun 20
+238|24/7
+239|24/7
+240|Mon 11-Wed 16
+241|Tue 11-Wed 16
+242|24/7
+243|24/7
+244|Sun 9-Mon 9
+245|Sat 9-Tue 9
+246|24/7
+247|24/7
+248|Fri 17-Mon 8
+249|Thu 8-Sun 20
+250|Thu 8-Sun 20
+251|Thu 14-Sun 16
+253|Mon 11-Fri 11
+254|Tue 18-Fri 8
+255|Mon 11-Fri 11
+256|Fri 11-Mon 11
+257|Fri 11-Mon 11
+258|Sun 10-Mon 11
+259|Mon 12-Thu 12
+260|Sun 9-Mon 10
+261|Mon 12-Tue 10
+262|Wed 9-Thu 17
+263|Mon 8-Tue 17
+264|Fri 8-Fri 17
+265|Mon 9-Thu 9
+266|Thu 9-Mon 9
+267|Sun 9-Mon 10
+268|Mon 10-Thu 10
+269|24/7
+270|24/7
+271|Tue 8-Thu 18
+272|24/7
+273|Wed 8-Fri 8
+274|Sat 10-Sun 10
+275|Sun 10-Wed 10
+276|24/7
+277|Mon 8-Mon 16, Tue 8-Wed 16, Thu 8-Fri 17, Sun 16-Mon 8
+278|24/7
+279|Mon 8-Mon 16, Tue 8-Wed 16, Thu 8-Fri 17, Sun 16-Mon 8
+280|Wed 17-Sun 8
+281|Wed 17-Sun 8
+282|24/7
+283|Mon 8-Wed 18
+285|Wed 7-Thu 18
+286|Thu 18-Sat 8
+287|Mon 8-Wed 17
+288|Sun 8-Wed 17
+289|Sat 8-Sat 20
+290|24/7
